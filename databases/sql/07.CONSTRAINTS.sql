@@ -80,7 +80,7 @@ TABLE t5;
 -- drop constraint
 ALTER TABLE t5 DROP CONSTRAINT id_unique;
 
--- primay and foreign keys
+-- primary and foreign keys
 CREATE TABLE t6 (
     id INT AUTO_INCREMENT PRIMARY KEY, 
     first_name VARCHAR(20),

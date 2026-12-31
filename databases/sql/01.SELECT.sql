@@ -1,6 +1,6 @@
 
 -- this is a comment 
-/* this is a multimline comment 
+/* this is a multiline comment 
     this is the second line
 */
 
@@ -8,7 +8,7 @@ SELECT 1+1; -- this is a comment till the end of the line
 SELECT 1+1; # this is a comment
 SELECT 1+1; /* this is a comment */
 SELECT 1+1; /* this is a comment
-that can extend to mutliple lines
+that can extend to multiple lines
 */
 SELECT 1 + /* this can also be an in-line comment */ 1;
 
@@ -23,7 +23,7 @@ SELECT 1, "Test"; -- select different data types
 
 SELECT 'Hello, SQL' AS greeting; -- alias
 
-SELECT "'This is a quoted text'"; -- embed different qoutes
+SELECT "'This is a quoted text'"; -- embed different quotes
 
 -- another way is to use the backslash as an escape character
 SELECT "\'This is a quoted text\'";

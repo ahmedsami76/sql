@@ -13,7 +13,7 @@ DESC t1;
 INSERT INTO t1 VALUES (1, 'ahmed');
 SELECT * from t1;
 
--- insert mutliple values into table t1
+-- insert multiple values into table t1
 INSERT INTO t1 VALUES (2, 'aya'), (3, 'john');
 SELECT * from t1;
 

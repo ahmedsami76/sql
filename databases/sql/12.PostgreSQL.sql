@@ -33,7 +33,7 @@ SELECT column_name, data_type, table_name FROM information_schema.columns;
 -- insert values into table t1
 INSERT INTO t1 VALUES (1, 'ahmed');
 
--- insert mutliple values into table t1
+-- insert multiple values into table t1
 INSERT INTO t1 VALUES (2, 'aya'), (3, 'john');
 
 -- create a table t2 based on t1
