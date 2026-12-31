@@ -29,7 +29,7 @@ SELECT CONVERT( SQRT(15) , DECIMAL (5 , 2 )); -- will round up based on defined 
 
 -- -------------------
 -- string data types
--- char, varchar, binary, varbindary, text, blob, enum
+-- char, varchar, binary, varbinary, text, blob, enum
 -- char (0 to 255) - varchar(0 to 65535)
 -- binary (0 to 255) - varbinary (0 to 65535)
 -- tinytext (255), text (64K), mediumtext (16MB), longtext (4GB)

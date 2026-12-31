@@ -6,8 +6,8 @@
 -- 4. create a table in the database using the below command
 -- # psql -U postgres
 -- postgres=# CREATE DATABASE sfpolice;
--- poatgres=# \c sfpolice
-poatgres=# CREATE TABLE
+-- postgres=# \c sfpolice
+postgres=# CREATE TABLE
     police_incident_reports (
         pd_id BIGINT,
         IncidentNum VARCHAR(10),
@@ -108,7 +108,7 @@ FROM (
 -- declare min, max, and avg as variables
 
 
-CREATE OR REPLACE FUNCTION avergae_no_of_incidents()
+CREATE OR REPLACE FUNCTION average_no_of_incidents()
 RETURNS INT 
 AS $$
 DECLARE 
@@ -123,11 +123,11 @@ BEGIN
 END;
 $$ LANGUAGE plpgsql;
 
-select avergae_no_of_incidents()
+select average_no_of_incidents()
 
 SELECT "Neighborhoods 2" AS Neighborhood, COUNT(*), 
 		CASE 
-			WHEN COUNT(*) > avergae_no_of_incidents() THEN 'High'
+			WHEN COUNT(*) > average_no_of_incidents() THEN 'High'
 			ELSE 'LOW'
 		END  AS State
 	FROM police_incident_reports GROUP BY "Neighborhoods 2" order by COUNT(*)
@@ -186,7 +186,7 @@ Select DISTINCT category, count(incidentnum) over(partition by category) from po
 SELECT pd_id, category, count(pd_id) over(partition by category order by pd_id) from public.police_incident_reports;
 
 <<<<<<< HEAD
--- the most ocurring category by year
+-- the most occurring category by year
 SELECT category, date_part('year', date) as year, count(category) over(partition by date_part('year', date) order by count(category) desc) from public.police_incident_reports;
 
 
@@ -199,7 +199,7 @@ SELECT pd_id, category, concat(cast(count(pd_id) over(partition by category orde
 -- return a unique number for each row
 select *, row_number() over() from police_incident_reports
 
--- you can create different windows by spcifying a partition
+-- you can create different windows by specifying a partition
 select category, pddistrict, date, row_number() over(partition by category) from police_incident_reports
 
 -- order the window to change the row number
