@@ -186,7 +186,7 @@ SELECT * FROM actor;
 ALTER TABLE language RENAME COLUMN last_update TO last_updated_time;
 SHOW COLUMNS FROM language;
 
--- CHANGE change cloumn name and specs
+-- CHANGE change column name and specs
 ALTER TABLE language 
 CHANGE last_updated_time last_updated_time2 TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
 
